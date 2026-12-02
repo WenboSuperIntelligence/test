@@ -664,6 +664,7 @@ tests/kernels/core/test_rocm_aiter_ops.py,12,15,0,0,0,1,test
 tests/kernels/core/test_rocm_misc_ops.py,11,26,0,0,0,0,test
 tests/kernels/core/test_rotary_embedding.py,1,192,0,0,0,0,test
 tests/kernels/core/test_rotary_embedding_mla_cache_fused.py,2,145,0,1,0,1,test
+tests/kernels/core/test_silu_and_mul_tail_alignment.py,2,450,0,0,0,0,test
 tests/kernels/core/test_uva.py,12,30,0,13,0,0,test
 tests/kernels/core/test_vit_bilinear_pos_embed.py,2,18,0,2,0,0,test
 tests/kernels/core/test_vit_fp8_attn.py,2,4,0,2,0,1,test
